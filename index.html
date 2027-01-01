@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Notes</h1>
+
+    <form id="note-form">
+      <label for="title">Title</label>
+      <input id="title" name="title" required autocomplete="off">
+
+      <label for="text">Text</label>
+      <textarea id="text" name="text" rows="4" required></textarea>
+
+      <button type="submit">Add note</button>
+    </form>
+
+    <div id="error" role="alert" hidden></div>
+    <p id="status" role="status">Loading notes…</p>
+    <ul id="notes"></ul>
+  </main>
+</body>
+</html>
